@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <defs>
+    <rect x="0" y="0" width="50.9116882454" height="50.9116882454" rx="0" ry="0" id="cell" stroke-width="1" opacity="1"/>
+  </defs>
+  <g stroke="black" stroke-width="1" opacity="1" transform="matrix(0.707106781187 0.353553390593 -0.707106781187 0.353553390593 320 210)translate(-203.646752982 -203.646752982) ">
+    <g fill="white" stroke-width="1" opacity="1">
+      <use href="#cell" xlink:href="#cell" x="0" y="0" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="101.823376491" y="0" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="203.646752982" y="0" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="305.470129473" y="0" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="50.9116882454" y="50.9116882454" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="152.735064736" y="50.9116882454" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="254.558441227" y="50.9116882454" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="356.381817718" y="50.9116882454" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="0" y="101.823376491" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="101.823376491" y="101.823376491" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="203.646752982" y="101.823376491" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="305.470129473" y="101.823376491" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="50.9116882454" y="152.735064736" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="152.735064736" y="152.735064736" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="254.558441227" y="152.735064736" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="356.381817718" y="152.735064736" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="0" y="203.646752982" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="101.823376491" y="203.646752982" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="203.646752982" y="203.646752982" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="305.470129473" y="203.646752982" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="50.9116882454" y="254.558441227" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="152.735064736" y="254.558441227" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="254.558441227" y="254.558441227" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="356.381817718" y="254.558441227" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="0" y="305.470129473" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="101.823376491" y="305.470129473" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="203.646752982" y="305.470129473" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="305.470129473" y="305.470129473" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="50.9116882454" y="356.381817718" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="152.735064736" y="356.381817718" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="254.558441227" y="356.381817718" stroke-width="1" opacity="1"/>
+      <use href="#cell" xlink:href="#cell" x="356.381817718" y="356.381817718" stroke-width="1" opacity="1"/>
+    </g>
+    <g fill="black" stroke-width="1" opacity="1">
+      <use href="#cell" xlink:href="#cell" x="50.9116882454" y="0" stroke-width="1" opacity="1" transform="rotate(90 76.3675323681 25.4558441227) "/>
+      <use href="#cell" xlink:href="#cell" x="152.735064736" y="0" stroke-width="1" opacity="1" transform="rotate(90 178.190908859 25.4558441227) "/>
+      <use href="#cell" xlink:href="#cell" x="254.558441227" y="0" stroke-width="1" opacity="1" transform="rotate(90 280.01428535 25.4558441227) "/>
+      <use href="#cell" xlink:href="#cell" x="356.381817718" y="0" stroke-width="1" opacity="1" transform="rotate(90 381.837661841 25.4558441227) "/>
+      <use href="#cell" xlink:href="#cell" x="0" y="50.9116882454" stroke-width="1" opacity="1" transform="rotate(90 25.4558441227 76.3675323681) "/>
+      <use href="#cell" xlink:href="#cell" x="101.823376491" y="50.9116882454" stroke-width="1" opacity="1" transform="rotate(90 127.279220614 76.3675323681) "/>
+      <use href="#cell" xlink:href="#cell" x="203.646752982" y="50.9116882454" stroke-width="1" opacity="1" transform="rotate(90 229.102597104 76.3675323681) "/>
+      <use href="#cell" xlink:href="#cell" x="305.470129473" y="50.9116882454" stroke-width="1" opacity="1" transform="rotate(90 330.925973595 76.3675323681) "/>
+      <use href="#cell" xlink:href="#cell" x="50.9116882454" y="101.823376491" stroke-width="1" opacity="1" transform="rotate(90 76.3675323681 127.279220614) "/>
+      <use href="#cell" xlink:href="#cell" x="152.735064736" y="101.823376491" stroke-width="1" opacity="1" transform="rotate(90 178.190908859 127.279220614) "/>
+      <use href="#cell" xlink:href="#cell" x="254.558441227" y="101.823376491" stroke-width="1" opacity="1" transform="rotate(90 280.01428535 127.279220614) "/>
+      <use href="#cell" xlink:href="#cell" x="356.381817718" y="101.823376491" stroke-width="1" opacity="1" transform="rotate(90 381.837661841 127.279220614) "/>
+      <use href="#cell" xlink:href="#cell" x="0" y="152.735064736" stroke-width="1" opacity="1" transform="rotate(90 25.4558441227 178.190908859) "/>
+      <use href="#cell" xlink:href="#cell" x="101.823376491" y="152.735064736" stroke-width="1" opacity="1" transform="rotate(90 127.279220614 178.190908859) "/>
+      <use href="#cell" xlink:href="#cell" x="203.646752982" y="152.735064736" stroke-width="1" opacity="1" transform="rotate(90 229.102597104 178.190908859) "/>
+      <use href="#cell" xlink:href="#cell" x="305.470129473" y="152.735064736" stroke-width="1" opacity="1" transform="rotate(90 330.925973595 178.190908859) "/>
+      <use href="#cell" xlink:href="#cell" x="50.9116882454" y="203.646752982" stroke-width="1" opacity="1" transform="rotate(90 76.3675323681 229.102597104) "/>
+      <use href="#cell" xlink:href="#cell" x="152.735064736" y="203.646752982" stroke-width="1" opacity="1" transform="rotate(90 178.190908859 229.102597104) "/>
+      <use href="#cell" xlink:href="#cell" x="254.558441227" y="203.646752982" stroke-width="1" opacity="1" transform="rotate(90 280.01428535 229.102597104) "/>
+      <use href="#cell" xlink:href="#cell" x="356.381817718" y="203.646752982" stroke-width="1" opacity="1" transform="rotate(90 381.837661841 229.102597104) "/>
+      <use href="#cell" xlink:href="#cell" x="0" y="254.558441227" stroke-width="1" opacity="1" transform="rotate(90 25.4558441227 280.01428535) "/>
+      <use href="#cell" xlink:href="#cell" x="101.823376491" y="254.558441227" stroke-width="1" opacity="1" transform="rotate(90 127.279220614 280.01428535) "/>
+      <use href="#cell" xlink:href="#cell" x="203.646752982" y="254.558441227" stroke-width="1" opacity="1" transform="rotate(90 229.102597104 280.01428535) "/>
+      <use href="#cell" xlink:href="#cell" x="305.470129473" y="254.558441227" stroke-width="1" opacity="1" transform="rotate(90 330.925973595 280.01428535) "/>
+      <use href="#cell" xlink:href="#cell" x="50.9116882454" y="305.470129473" stroke-width="1" opacity="1" transform="rotate(90 76.3675323681 330.925973595) "/>
+      <use href="#cell" xlink:href="#cell" x="152.735064736" y="305.470129473" stroke-width="1" opacity="1" transform="rotate(90 178.190908859 330.925973595) "/>
+      <use href="#cell" xlink:href="#cell" x="254.558441227" y="305.470129473" stroke-width="1" opacity="1" transform="rotate(90 280.01428535 330.925973595) "/>
+      <use href="#cell" xlink:href="#cell" x="356.381817718" y="305.470129473" stroke-width="1" opacity="1" transform="rotate(90 381.837661841 330.925973595) "/>
+      <use href="#cell" xlink:href="#cell" x="0" y="356.381817718" stroke-width="1" opacity="1" transform="rotate(90 25.4558441227 381.837661841) "/>
+      <use href="#cell" xlink:href="#cell" x="101.823376491" y="356.381817718" stroke-width="1" opacity="1" transform="rotate(90 127.279220614 381.837661841) "/>
+      <use href="#cell" xlink:href="#cell" x="203.646752982" y="356.381817718" stroke-width="1" opacity="1" transform="rotate(90 229.102597104 381.837661841) "/>
+      <use href="#cell" xlink:href="#cell" x="305.470129473" y="356.381817718" stroke-width="1" opacity="1" transform="rotate(90 330.925973595 381.837661841) "/>
+    </g>
+  </g>
+</svg>

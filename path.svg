@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <defs>
+  </defs>
+  <path d="M 85 210 C 100 0 490 10 550 190 Q 500 390 260 330 L 130 300 Z" stroke-dasharray="14 9" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#184aa0" stroke-width="5" opacity="1"/>
+</svg>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <defs>
+  </defs>
+  <rect x="140" y="115" width="360" height="190" rx="22" ry="22" fill="#48bcc1" stroke="#102647" stroke-width="5" opacity="1" transform="translate(10 5) rotate(-20 320 210) translate(320 210) scale(1.1) translate(-320 -210) "/>
+</svg>
